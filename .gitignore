@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Secrets — should never appear in a public repo, but belt and braces
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials*.json
